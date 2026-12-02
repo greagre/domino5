@@ -1,1 +1,68 @@
-placeholder: game.html will be uploaded next
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Домино «Пятёрка»</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<div id="app">
+  <div id="topbar">
+    <button id="back" title="Меню">☰</button>
+    <div class="side left"><span class="nm">Вы</span><span class="pt" id="scYou">0</span></div>
+    <div class="mid" id="roundLbl">Раунд 1<br><span style="font-size:11px;opacity:.7">до 100</span></div>
+    <div class="side right" id="rightScores"></div>
+  </div>
+  <div id="table" class="grid">
+    <div id="board"></div>
+    <div id="sum" style="display:none"></div>
+    <div id="pop"></div>
+  </div>
+  <div id="bottom">
+    <div id="turn"></div>
+    <div id="hand"></div>
+    <div id="bar">
+      <button id="bazarBtn">БАЗАР</button>
+    </div>
+  </div>
+  <div id="bazar">
+    <button id="bazarClose">✕</button>
+    <h3>Базар</h3>
+    <div id="bazarList"></div>
+  </div>
+</div>
+
+<div id="menu">
+  <h1>ДОМИНО · ПЯТЁРКА</h1>
+  <div class="row">
+    <label>Игроков</label>
+    <div class="seg" id="segP">
+      <button data-v="1">1</button><button data-v="2" class="on">2</button><button data-v="3">3</button><button data-v="4">4</button>
+    </div>
+  </div>
+  <div class="row">
+    <label>Уровень соперников</label>
+    <div class="seg" id="segL">
+      <button data-v="1">Лёгкий</button><button data-v="2" class="on">Средний</button><button data-v="3">Сложный</button><button data-v="4">Максимум</button>
+    </div>
+  </div>
+  <div class="row">
+    <label>Режим</label>
+    <div class="seg" id="segM">
+      <button data-v="1" class="on">Стандарт</button><button data-v="2">Открытые</button><button data-v="3">Открыт базар</button>
+    </div>
+  </div>
+  <button id="start">Играть</button>
+  <div class="hint">Пятёрка — сумма открытых концов, кратная 5. Первый дубль становится крестом.</div>
+</div>
+
+<div id="over">
+  <h2 id="ovTitle">Раунд окончен</h2>
+  <p id="ovText"></p>
+  <button id="ovBtn">Продолжить</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
